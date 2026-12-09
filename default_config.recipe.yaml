@@ -6,4 +6,4 @@ recipe:
   description: >-
     粵語三拼默認配置
 install_files: >-
-  lua/tri_jyutping_config.lua
+  lua/trikey_jyutping_config.lua

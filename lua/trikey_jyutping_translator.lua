@@ -1,4 +1,4 @@
-local config = require("triple_jyutping_config")
+local config = require("trikey_jyutping_config")
 
 local maps = {}
 maps.ind_of_key = {}

@@ -7,5 +7,5 @@ recipe:
     粵語三拼
 install_files: >-
   *.yaml
-  lua/triple_jyutping.lua
+  lua/trikey_jyutping_translator.lua
   lua/common/trikey.lua
